@@ -5,6 +5,7 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import { Header, type Section } from './components/Header';
+import { DpeRegistrationNotice } from './components/DpeRegistrationNotice';
 import { StatsSummary } from './components/StatsSummary';
 import { DpeStudyPlan } from './components/DpeStudyPlan';
 import { ObjectiveCard } from './components/ObjectiveCard';
@@ -146,6 +147,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-paper flex flex-col selection:bg-sage-200 selection:text-sage-900">
+      <DpeRegistrationNotice />
       <Header
         section={section}
         onSectionChange={changeSection}
