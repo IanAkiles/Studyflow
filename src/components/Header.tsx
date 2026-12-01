@@ -18,7 +18,7 @@ const NAV: { id: Section; label: string }[] = [
 export const Header: React.FC<HeaderProps> = ({ section, onSectionChange, onOpenCreateModal, onResetSamples }) => {
   return (
     <header className="sticky top-0 z-30 border-b border-stone-200/70 bg-paper/90 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-4xl items-center justify-between gap-4 px-4 sm:px-6">
+      <div className="mx-auto flex min-h-16 max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2 sm:flex-nowrap sm:px-6 sm:py-0">
         <h1 className="font-display text-2xl text-stone-900">
           Study<span className="text-sage-600">Flow</span>
         </h1>

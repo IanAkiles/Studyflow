@@ -147,7 +147,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-paper flex flex-col selection:bg-sage-200 selection:text-sage-900">
-      <DpeRegistrationNotice />
+      <DpeRegistrationNotice disabled={isFormModalOpen || Boolean(objectiveToDelete)} />
       <Header
         section={section}
         onSectionChange={changeSection}
