@@ -74,7 +74,7 @@ export function DpeRegistrationNotice({ disabled }: { disabled: boolean }) {
         <div className="mt-5 grid gap-3 rounded-2xl bg-emerald-50 p-4 text-sm text-slate-800">
           <div className="flex items-start gap-3">
             <CalendarDays className="mt-0.5 shrink-0 text-emerald-700" size={20} />
-            <div><strong>Período de inscrição:</strong><p>30/11/2026 a 04/01/2027</p></div>
+            <div><strong>Período de inscrição:</strong><p>30/11/2026 a 04/01/2027</p><p>Pagamento da taxa até 05/01/2027.</p></div>
           </div>
           <div className="flex items-start gap-3">
             <GraduationCap className="mt-0.5 shrink-0 text-emerald-700" size={20} />

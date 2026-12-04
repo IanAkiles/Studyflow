@@ -2,7 +2,14 @@
 
 > Plano operacional personalizado para estudar o cargo de **Assistente Técnico de Defensoria, especialidade Assistente Técnico Administrativo**. O nome “auxiliar administrativo” é informal; o nome exato deve ser conferido no edital do concurso pretendido.
 
-## Situação das fontes (30/10/2026)
+## Concurso vigente: edital de 2026
+
+- **Inscrições:** até 04/01/2027. **Pagamento:** até 05/01/2027. **Prova prevista:** 07/03/2027.
+- **Formato:** 60 questões objetivas em 3 horas, sendo 20 de Conhecimentos Gerais e 40 de Conhecimentos Específicos.
+- Consulte a [página do concurso na FCC](https://www.concursosfcc.com.br/concursos/dpeam124/index.html) para o edital, as retificações e o programa do cargo. Confira também o [cronograma publicado pela Defensoria](https://defensoria.am.def.br/2026/10/31/defensoria-do-amazonas-divulga-edital-do-6o-concurso-para-servidores-que-atuarao-em-13-cidades-do-estado/). As datas podem mudar.
+- Use o material de 2023 para praticar. Para decidir o que entra no seu cronograma, siga o Anexo II do edital vigente e suas retificações.
+
+## Referências históricas do material
 
 - **Fonte principal do conteúdo programático aqui incluído:** edital FCC nº 01/2023, Anexo II. O conteúdo está **identificado como histórico**, e não como transcrição confirmada do edital do VI Concurso de 2026.
 - **Formato da prova histórica:** 60 questões objetivas, 20 de Conhecimentos Gerais e 40 Específicos, 3 horas (edital de 2023). O regulamento do VI Concurso/2026 também prevê 60 questões; prevalece o edital vigente para pesos e datas.
