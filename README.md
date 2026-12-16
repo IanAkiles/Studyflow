@@ -1,6 +1,6 @@
 # StudyFlow
 
-Organizador de objetivos de estudo com prazos, status e filtros. O painel da DPE-AM inclui revisões, questões autorais e um plano para Assistente Técnico Administrativo, baseado no conteúdo histórico do edital de 2023. Consulte o [plano de estudos](docs/PLANO-DPE-AM-ADMINISTRATIVO.md) para ver as fontes e o contexto do material.
+Organizador de objetivos de estudo com prazos, status e filtros. O painel da DPE-AM reúne revisões, questões autorais e um plano para Assistente Técnico Administrativo. No [plano de estudos](docs/PLANO-DPE-AM-ADMINISTRATIVO.md#concurso-vigente-edital-de-2026), consulte primeiro a seção do edital de 2026. Use o material de 2023 para praticar, não como confirmação do programa: para escolher os assuntos, siga o Anexo II vigente e as retificações.
 
 ## Rodar localmente
 
